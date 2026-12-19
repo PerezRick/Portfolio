@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Rick Lorenz T. Perez, 3rd year BS Information Technology student from Lupon, Davao Oriental.">
+  <meta name="theme-color" content="#000000">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <title>Rick Lorenz T. Perez | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="side" id="side">
+      <div class="profile">
+        <div class="avatar">
+          <img src="images/profile.jpg" alt="Rick Lorenz T. Perez" width="120" height="120"
+               onerror="this.remove()">
+          <span>RP</span>
+        </div>
+        <div class="who">
+          <h2>Rick Lorenz T. Perez</h2>
+          <p>BSIT Student</p>
+        </div>
+      </div>
+
+      <p class="status"><i></i> 3rd year at DOrSU</p>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#home" class="active"><code>~/</code>home</a></li>
+          <li><a href="#about"><code>~/</code>about</a></li>
+          <li><a href="#skills"><code>~/</code>skills</a></li>
+          <li><a href="#projects"><code>~/</code>projects</a></li>
+          <li><a href="#education"><code>~/</code>education</a></li>
+          <li><a href="#contact"><code>~/</code>contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="side-foot">
+        <div class="socials">
+          <a href="mailto:perezrick358@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@RickPerez14" target="_blank" rel="noopener" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.900.5A3 3 0 0 0 1 7.200 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.800a3 3 0 0 0 2.100 2.100c1.900.5 8.900.5 8.900.5s7 0 8.900-.5a3 3 0 0 0 2.100-2.100A31 31 0 0 0 23.500 12 31 31 0 0 0 23 7.200zM9.800 15.100V8.900l5.800 3.100z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/search/top?q=Rick%20Lorenz%20Tuballa%20Perez" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M13.500 22v-8.200h2.800l.4-3.300h-3.200V8.400c0-.9.300-1.600 1.600-1.600h1.700V3.900c-.3 0-1.300-.1-2.500-.1-2.500 0-4.200 1.500-4.200 4.300v2.400H7.300v3.300h2.800V22z"/></svg>
+          </a>
+        </div>
+        <small>Lupon, Davao Oriental</small>
+      </div>
+      <button class="theme-btn" id="theme" type="button" aria-label="Switch between light and dark mode" title="Light / Dark">
+        <svg class="i-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </aside>
+
+    <!-- CONTENT -->
+    <main id="main">
+
+      <!-- HOME -->
+      <section id="home" class="hero">
+        <div class="hero-copy">
+          <p class="prompt"><span>$</span> whoami</p>
+          <h1>Rick Lorenz<br><em>T. Perez</em></h1>
+          <p class="typed-line">I'm a <b id="typed"></b><span class="caret"></span></p>
+          <p class="lead">
+            A 20-year-old IT student from Lupon, Davao Oriental, learning how to build
+            websites and software one project at a time.
+          </p>
+          <div class="cta">
+            <a class="btn btn-solid" href="#projects">See my work</a>
+            <a class="btn btn-line" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="term" aria-hidden="true">
+          <div class="term-bar"><i></i><i></i><i></i><span>profile.js</span></div>
+          <pre><span class="k">const</span> <span class="v">rick</span> = {
+  <span class="p">name</span>:    <span class="s">"Rick Lorenz T. Perez"</span>,
+  <span class="p">age</span>:     <span class="n">20</span>,
+  <span class="p">from</span>:    <span class="s">"Lupon, Davao Oriental"</span>,
+  <span class="p">studying</span>: <span class="s">"BS Information Technology"</span>,
+  <span class="p">year</span>:    <span class="n">3</span>,
+  <span class="p">school</span>:  <span class="s">"DOrSU Main Campus"</span>,
+  <span class="p">learning</span>: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JS"</span>, <span class="s">"PHP"</span>],
+};</pre>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <h2 class="title"><code>~/about</code> Who I am</h2>
+        <div class="bento">
+          <article class="tile t-wide reveal">
+            <h3>Hello there</h3>
+            <p>
+              I'm Rick, a third year Bachelor of Information Technology student at Davao
+              Oriental State University. I grew up in Lupon, Davao Oriental, and I'm now
+              building my skills in web development and programming, and I'm currently learning PHP. I create small
+              projects to practice what I learn in class.
+            </p>
+          </article>
+          <article class="tile big-num reveal"><span>20</span><p>years old</p></article>
+          <article class="tile reveal">
+            <h4>Home</h4>
+            <p>Lupon, Davao Oriental, Philippines</p>
+          </article>
+          <article class="tile reveal">
+            <h4>Course</h4>
+            <p>BS Information Technology</p>
+          </article>
+          <article class="tile t-wide accent reveal">
+            <h4>Currently</h4>
+            <p>3rd year at <b>Davao Oriental State University</b>, Main Campus. Learning the basics, building my first projects, and right now <b>learning PHP</b>.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <h2 class="title"><code>~/skills</code> The basics I know</h2>
+        <div class="skill-grid">
+          <div class="skill reveal"><div class="sk-ico">&lt;/&gt;</div><h3>HTML</h3><p>Page structure and semantic markup</p><div class="pips" data-n="3"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="skill reveal"><div class="sk-ico">{ }</div><h3>CSS</h3><p>Styling, layouts and responsive design</p><div class="pips" data-n="3"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="skill reveal"><div class="sk-ico">JS</div><h3>JavaScript</h3><p>Basic interactivity and logic</p><div class="pips" data-n="2"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="skill reveal"><div class="sk-ico">Java</div><h3>Java</h3><p>Basic programs, logic and problem solving</p><div class="pips" data-n="2"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="skill reveal"><div class="sk-ico">PHP</div><h3>PHP <em class="now-tag">learning now</em></h3><p>Server-side scripting, just getting started</p><div class="pips" data-n="1"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="skill reveal"><div class="sk-ico">Git</div><h3>Git &amp; GitHub</h3><p>Uploading and publishing projects</p><div class="pips" data-n="2"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="skill reveal"><div class="sk-ico">&#9998;</div><h3>VS Code</h3><p>Writing and testing code</p><div class="pips" data-n="3"><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <p class="note reveal"><code>// still learning</code> Each dot shows my current comfort level, and I'm adding more every semester.</p>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <h2 class="title"><code>~/projects</code> Things I've made</h2>
+        <div class="proj-list">
+          <article class="proj reveal">
+            <div class="proj-no">01</div>
+            <div class="proj-body">
+              <h3>Personal Portfolio Website</h3>
+              <p>The website you're looking at, built with HTML, CSS and JavaScript and published with GitHub Pages.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            </div>
+            <a class="proj-link" href="https://github.com/your-username/portfolio" target="_blank" rel="noopener">View code &nearr;</a>
+          </article>
+          <article class="proj reveal">
+            <div class="proj-no">02</div>
+            <div class="proj-body">
+              <h3>My Favorite Place</h3>
+              <p>My project for Integrative Programming 1. It's a small website about a place I love, starting with a login and sign-up page that has a looping video playing behind the form to give it a live, welcoming feel. I used it to practice page structure, styling and working with media. Deployed on Vercel.</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>Video Background</span></div>
+            </div>
+            <a class="proj-link" href="https://my-favorite-place-six.vercel.app/login.html" target="_blank" rel="noopener">View live &nearr;</a>
+          </article>
+          <article class="proj reveal">
+            <div class="proj-no">03</div>
+            <div class="proj-body">
+              <h3>Java &amp; Python Practice Programs</h3>
+              <p>A collection of beginner programs I wrote while learning to code, including a calculator, BMI calculator, grade checker, vowel counter and a username and password login with limited attempts.</p>
+              <div class="tags"><span>Java</span><span>Python</span><span>GitHub</span></div>
+            </div>
+            <a class="proj-link" href="https://github.com/PerezRick/Projects" target="_blank" rel="noopener">View code &nearr;</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="education">
+        <h2 class="title"><code>~/education</code> My journey</h2>
+        <ol class="path">
+          <li class="reveal">
+            <span class="lvl">Elementary</span>
+            <h3>Comara T. Manuel Central Elementary School II</h3>
+          </li>
+          <li class="reveal">
+            <span class="lvl">High School</span>
+            <h3>Lupon National Comprehensive High School</h3>
+          </li>
+          <li class="reveal now">
+            <span class="lvl">College &middot; now</span>
+            <h3>Davao Oriental State University, Main Campus</h3>
+            <p>Bachelor of Information Technology, 3rd Year</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <h2 class="title"><code>~/contact</code> Say hello</h2>
+        <div class="contact reveal">
+          <p class="big">Let's connect.<br>Send me a message anytime.</p>
+          <div class="mail-row">
+            <a class="mail" href="mailto:perezrick358@gmail.com">perezrick358@gmail.com</a>
+            <button class="copy" id="copy" type="button">Copy</button>
+          </div>
+          <div class="c-links">
+            <a href="https://www.youtube.com/@RickPerez14" target="_blank" rel="noopener"><b>YouTube</b><span>@RickPerez14</span></a>
+            <a href="https://www.facebook.com/search/top?q=Rick%20Lorenz%20Tuballa%20Perez" target="_blank" rel="noopener"><b>Facebook</b><span>Rick Lorenz Tuballa Perez</span></a>
+          </div>
+        </div>
+        <footer>
+          <p>&copy; <span id="year">2026</span> Rick Lorenz T. Perez</p>
+          <p>Handmade with HTML, CSS &amp; JavaScript</p>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
